@@ -1,0 +1,4 @@
+version: 2.0
+name: sentinel-moderation-app
+description: AI-powered Reddit moderation assistant
+type: app

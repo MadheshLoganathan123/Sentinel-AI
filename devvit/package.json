@@ -1,0 +1,15 @@
+{
+  "name": "sentinel-moderation-app",
+  "version": "1.0.0",
+  "description": "Sentinel AI Moderation App",
+  "main": "src/main.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@devvit/public-api": "^0.10.22"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
